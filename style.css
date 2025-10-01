@@ -1,0 +1,26 @@
+#header {
+    text-align: center;
+    background-color: #3a5a40;
+    padding: 30px;
+	margin: 0 auto;
+    margin-top: 15px;
+    border-radius: 15px;
+}
+
+#output, #main {
+    background-color: #3a5a40;
+    padding: 30px;
+	margin: 0 auto;
+    margin-top: 15px;
+    border-radius: 15px;
+}
+
+body {
+    background-color: #588157;
+    color: #dad7cd;
+    font-family:'Courier New', Courier, monospace
+}
+
+hr {
+    background-color: #dad7cd;
+}
